@@ -2,7 +2,11 @@
 
 Python exercises and sample solutions.
 
-- [x] charpter1
-- [x] charpter2
-- [x] charpter5
-
+- [x] chapter1
+- [x] chapter2
+- [x] chapter5-1
+- [x] chapter5-2
+- [ ] chapter6 - Building
+- [x] assignment1
+- [ ] assignment2
+- [x] lab1
