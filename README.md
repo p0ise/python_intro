@@ -8,5 +8,5 @@ Python exercises and sample solutions.
 - [x] chapter5-2
 - [x] chapter6
 - [x] assignment1
-- [ ] assignment2 - Building
+- [x] assignment2
 - [x] lab1
