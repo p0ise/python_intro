@@ -10,3 +10,4 @@ Python exercises and sample solutions.
 - [x] assignment1
 - [x] assignment2
 - [x] lab1
+- [x] lab2
